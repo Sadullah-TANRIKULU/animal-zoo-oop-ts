@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animals in Zoo</title>
+    <style>
+      #form {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Animals in Zoo</h1>
+    <form id="form">
+      <label for="input-name">Name of Animal</label>
+      <input id="input-name" type="text" name="nameOfAnimal" />
+      <label for="input-sound">Sound of Animal</label>
+      <input id="input-sound" type="text" name="soundOfAnimal" />
+      <label for="input-description">Description of Animal</label>
+      <input id="input-description" type="text" name="descriptionOfAnimal" />
+
+      <fieldset>
+        <legend>Pick animal type :</legend>
+
+        <label for="parrot">Parrot</label>
+        <input type="radio" name="radio-btn" value="Parrot" id="parrot" />
+        <label for="dog">Dog</label>
+        <input type="radio" name="radio-btn" value="Dog" id="dog" />
+      </fieldset>
+      <button id="btn" type="button">Submit</button>
+    </form>
+    <br><br>
+    <section>
+        <div id="display" ></div>
+    </section>
+
+    <script src="../dist/index.js" type="module" ></script>
+  </body>
+</html>

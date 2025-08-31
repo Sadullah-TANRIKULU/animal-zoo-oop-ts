@@ -1,0 +1,1 @@
+This is a fun project that is, to learn and practice again OOP principles within TS/JS.
